@@ -1,21 +1,48 @@
 /* ===== Lab Trix — Modern Static Site ===== */
 :root {
+  /* Surfaces */
   --bg: #070F1A;
   --bg-elevated: #0C1829;
   --bg-card: #0F1F35;
   --border: rgba(255, 255, 255, 0.08);
+
+  /* Text */
   --text: #E8F0F8;
   --text-muted: #8BA3B8;
+  --text-on-accent: #041018;
+
+  /* Brand accent (site UI) */
   --accent: #00E5C0;
   --accent-2: #0EA5E9;
   --accent-glow: rgba(0, 229, 192, 0.25);
   --gradient: linear-gradient(135deg, #00E5C0 0%, #0EA5E9 100%);
+
+  /* App icon brand */
+  --icon-purple: #7B5CFF;
+  --icon-blue-mid: #5B6CFF;
+  --icon-blue: #2E8BFF;
+  --icon-dot: #2EE6C8;
+  --icon-gradient: linear-gradient(145deg, #7B5CFF 0%, #5B6CFF 55%, #2E8BFF 100%);
+
+  /* Shape */
   --radius: 16px;
   --radius-sm: 10px;
+  --radius-pill: 99px;
+  --radius-icon: 14px;
+
+  /* Type */
   --font-fa: 'Vazirmatn', system-ui, sans-serif;
   --font-en: 'Inter', system-ui, sans-serif;
+
+  /* Layout */
   --header-h: 72px;
+  --container: 1160px;
+  --space-section: 100px;
+
+  /* Motion */
   --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
