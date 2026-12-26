@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab Trix | لب‌تریکس</title>
+  <meta name="description" content="مجموعه نرم‌افزارهای تخصصی آزمایشگاهی لب‌تریکس — کنترل کیفی، انبارداری، ارزیابی، محاسبه هزینه و فضای کاری تیمی" />
+  <meta name="theme-color" content="#0B1C2D" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Preloader / Logo Animation -->
+  <div id="preloader" class="preloader">
+    <div class="logo-animation">
+      <div class="logo-mark">
+        <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle class="logo-ring" cx="40" cy="40" r="36" stroke="url(#grad)" stroke-width="3"/>
+          <path class="logo-flask" d="M28 22h24v6l-6 22a8 8 0 01-12 0L28 28V22z" stroke="#00E5C0" stroke-width="2.5" fill="none"/>
+          <circle class="logo-bubble b1" cx="36" cy="42" r="2.5" fill="#00E5C0"/>
+          <circle class="logo-bubble b2" cx="44" cy="48" r="1.8" fill="#00E5C0"/>
+          <circle class="logo-bubble b3" cx="40" cy="36" r="1.5" fill="#00E5C0"/>
+          <defs>
+            <linearGradient id="grad" x1="0" y1="0" x2="80" y2="80">
+              <stop stop-color="#00E5C0"/>
+              <stop offset="1" stop-color="#0EA5E9"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <span class="logo-lab">LAB</span><span class="logo-trix">TRIX</span>
+      </div>
+      <div class="loading-bar"><div class="loading-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <div class="brand-mark">
+          <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="url(#g2)" stroke-width="2"/><path d="M14 11h12v3l-3 11a4 4 0 01-6 0L14 14V11z" stroke="#00E5C0" stroke-width="1.8" fill="none"/><defs><linearGradient id="g2" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#00E5C0"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient></defs></svg>
+        </div>
+        <span class="brand-name">Lab<span>Trix</span></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav-link" data-i18n="nav.home">خانه</a>
+        <a href="#products" class="nav-link" data-i18n="nav.products">محصولات</a>
+        <a href="#why" class="nav-link" data-i18n="nav.why">چرا لب‌تریکس</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">تماس</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="fa">FA</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="ar">AR</button>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="hero-grid"></div>
+        <div class="hero-glow"></div>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-badge" data-i18n="hero.badge">مجموعه نرم‌افزارهای تخصصی آزمایشگاه</div>
+        <h1 class="hero-title">
+          <span data-i18n="hero.title1">لب‌تریکس</span>
+          <span class="gradient-text" data-i18n="hero.title2">هوشمندسازی آزمایشگاه</span>
+        </h1>
+        <p class="hero-desc" data-i18n="hero.desc">
+          از کنترل کیفی و مدیریت انبار تا ارزیابی عملکرد و محاسبه هزینه هر تست — همه ابزارهای ضروری آزمایشگاه در یک مجموعه یکپارچه.
+        </p>
+        <div class="hero-cta">
+          <a href="#products" class="btn btn-primary">
+            <span data-i18n="hero.cta1">مشاهده محصولات</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta2">درخواست دمو</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-num">۵+</div>
+            <div class="stat-label" data-i18n="hero.stat1">محصول تخصصی</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">۲</div>
+            <div class="stat-label" data-i18n="hero.stat2">نسخه نصبی و آنلاین</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">۲۴/۷</div>
+            <div class="stat-label" data-i18n="hero.stat3">پشتیبانی</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="products">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="products.tag">محصولات</span>
+          <h2 class="section-title" data-i18n="products.title">مجموعه کامل ابزارهای آزمایشگاهی</h2>
+          <p class="section-desc" data-i18n="products.desc">هر نرم‌افزار را می‌توانید جداگانه یا به صورت مجموعه تهیه کنید.</p>
+        </div>
+
+        <div class="products-grid">
+          <!-- Lab Trix QC -->
+          <article class="product-card featured">
+            <div class="product-icon">
+              <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="8" width="32" height="32" rx="8" stroke="currentColor" stroke-width="2"/><path d="M16 24h16M24 16v16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name" data-i18n="p1.name">لب‌تریکس (کنترل کیفی)</h3>
+              <p class="product-desc" data-i18n="p1.desc">نرم‌افزار کنترل کیفی آزمایشگاه تشخیص طبی. ثبت نتایج، رسم نمودارهای کنترل و تهیه خروجی‌های حرفه‌ای در نسخه نصبی و آنلاین.</p>
+              <ul class="product-features">
+                <li data-i18n="p1.f1">رسم و بررسی نمودار کنترل</li>
+                <li data-i18n="p1.f2">خروجی SQLite، PDF و CSV</li>
+                <li data-i18n="p1.f3">نسخه نصبی ویندوز + نسخه آنلاین</li>
+                <li data-i18n="p1.f4">دوره آزمایشی رایگان</li>
+              </ul>
+              <a href="https://qc.labtrix.ir/" target="_blank" rel="noopener" class="product-link">
+                <span data-i18n="products.visit">ورود به محصول</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Anbarix -->
+          <article class="product-card">
+            <div class="product-icon">
+              <svg viewBox="0 0 48 48" fill="none"><path d="M8 16l16-8 16 8v16l-16 8-16-8V16z" stroke="currentColor" stroke-width="2"/><path d="M8 16l16 8 16-8M24 24v16" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name" data-i18n="p2.name">انباریکس / اینوورا</h3>
+              <p class="product-desc" data-i18n="p2.desc">مدیریت هوشمند موجودی، گردش کالا و تاریخ انقضای مواد و تجهیزات آزمایشگاه با هشدارهای نقطه سفارش.</p>
+              <ul class="product-features">
+                <li data-i18n="p2.f1">پایش موجودی و نقطه سفارش</li>
+                <li data-i18n="p2.f2">هشدار تاریخ انقضا</li>
+                <li data-i18n="p2.f3">پروفایل اختصاصی هر کالا</li>
+                <li data-i18n="p2.f4">گردش و رهگیری کالا</li>
+              </ul>
+              <a href="https://invora.labtrix.ir/login.html" target="_blank" rel="noopener" class="product-link">
+                <span data-i18n="products.visit">ورود به محصول</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Cost Calculation -->
+          <article class="product-card">
+            <div class="product-icon">
+              <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2"/><path d="M24 14v20M18 20h12M18 28h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name" data-i18n="p3.name">محاسبه هزینه هر تست</h3>
+              <p class="product-desc" data-i18n="p3.desc">هزینه تمام‌شده هر تست آزمایشگاهی را محاسبه کنید و با تعرفه مقایسه نمایید تا تصمیم‌گیری مالی دقیق‌تری داشته باشید.</p>
+              <ul class="product-features">
+                <li data-i18n="p3.f1">محاسبه هزینه واقعی هر تست</li>
+                <li data-i18n="p3.f2">مقایسه با تعرفه</li>
+                <li data-i18n="p3.f3">قابل تهیه جداگانه یا همراه مجموعه</li>
+                <li data-i18n="p3.f4">گزارش‌های مالی شفاف</li>
+              </ul>
+              <a href="https://qc.labtrix.ir/#demo" target="_blank" rel="noopener" class="product-link">
+                <span data-i18n="products.demo">درخواست دمو</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Arzyab -->
+          <article class="product-card">
+            <div class="product-icon">
+              <svg viewBox="0 0 48 48" fill="none"><path d="M12 36V20l12-8 12 8v16" stroke="currentColor" stroke-width="2"/><path d="M18 28h12M18 22h12M18 34h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name" data-i18n="p4.name">ارزیاب</h3>
+              <p class="product-desc" data-i18n="p4.desc">سامانه ارزیابی و بررسی عملکرد آزمایشگاه برای پایش کیفیت، انطباق و بهبود مستمر فرآیندها.</p>
+              <ul class="product-features">
+                <li data-i18n="p4.f1">ارزیابی ساختارمند</li>
+                <li data-i18n="p4.f2">پایش شاخص‌های کلیدی</li>
+                <li data-i18n="p4.f3">گزارش‌های تحلیلی</li>
+                <li data-i18n="p4.f4">دسترسی آنلاین امن</li>
+              </ul>
+              <a href="https://arzyab.labtrix.ir/login" target="_blank" rel="noopener" class="product-link">
+                <span data-i18n="products.visit">ورود به محصول</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Workino -->
+          <article class="product-card">
+            <div class="product-icon">
+              <svg viewBox="0 0 48 48" fill="none"><circle cx="16" cy="18" r="5" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="18" r="5" stroke="currentColor" stroke-width="2"/><path d="M8 36c0-5 4-8 8-8h0c4 0 8 3 8 8M24 36c0-5 4-8 8-8h0c4 0 8 3 8 8" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name" data-i18n="p5.name">ورکینو</h3>
+              <p class="product-desc" data-i18n="p5.desc">فضای کاری تیمی برای همکاری، دورکاری و مدیریت پروژه‌ها — طراحی شده برای تیم‌های آزمایشگاهی و سازمانی.</p>
+              <ul class="product-features">
+                <li data-i18n="p5.f1">فضای کاری مشترک</li>
+                <li data-i18n="p5.f2">مدیریت وظایف و پروژه‌ها</li>
+                <li data-i18n="p5.f3">ارتباطات تیمی</li>
+                <li data-i18n="p5.f4">مناسب دورکاری</li>
+              </ul>
+              <a href="https://workino.novaholding.ir/app/" target="_blank" rel="noopener" class="product-link">
+                <span data-i18n="products.visit">ورود به محصول</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Lab Trix -->
+    <section class="why" id="why">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="why.tag">مزایا</span>
+          <h2 class="section-title" data-i18n="why.title">چرا لب‌تریکس؟</h2>
+          <p class="section-desc" data-i18n="why.desc">از تجربه واقعی آزمایشگاه ساخته شده تا کار روزمره شما را ساده‌تر کند.</p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-num">۰۱</div>
+            <h3 data-i18n="why.1.title">طراحی شده توسط متخصصان آزمایشگاه</h3>
+            <p data-i18n="why.1.desc">از نیاز واقعی کار با برگه‌ها و فایل‌های پراکنده متولد شد تا محیطی ساده و کاربردی ارائه دهد.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-num">۰۲</div>
+            <h3 data-i18n="why.2.title">نسخه نصبی و آنلاین</h3>
+            <p data-i18n="why.2.desc">انتخاب بین ذخیره محلی روی ویندوز یا دسترسی از هر دستگاه با مرورگر — متناسب با شیوه کار شما.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-num">۰۳</div>
+            <h3 data-i18n="why.3.title">مجموعه یکپارچه</h3>
+            <p data-i18n="why.3.desc">کنترل کیفی، انبار، هزینه و ارزیابی در کنار هم — قابل تهیه جداگانه یا به صورت بسته کامل.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-num">۰۴</div>
+            <h3 data-i18n="why.4.title">دوره آزمایشی رایگان</h3>
+            <p data-i18n="why.4.desc">قبل از خرید، نسخه نصبی را یک ماه و نسخه آنلاین را ۱۵ روز رایگان امتحان کنید.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA / Contact -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-content">
+            <h2 data-i18n="contact.title">آماده شروع هستید؟</h2>
+            <p data-i18n="contact.desc">برای دریافت دمو، نسخه آزمایشی یا مشاوره رایگان با ما در ارتباط باشید.</p>
+            <div class="contact-info">
+              <a href="tel:+989173307089" class="contact-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                <span>۰۹۱۷۳۳۰۷۰۸۹</span>
+              </a>
+              <a href="mailto:labtrix.qc@gmail.com" class="contact-item">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span>labtrix.qc@gmail.com</span>
+              </a>
+            </div>
+            <div class="contact-cta">
+              <a href="https://qc.labtrix.ir/#demo" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="contact.cta">درخواست دمو و نسخه آزمایشی</a>
+            </div>
+          </div>
+          <div class="contact-visual">
+            <div class="visual-circle"></div>
+            <div class="visual-circle"></div>
+            <div class="visual-circle"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <div class="brand-mark">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="url(#g3)" stroke-width="2"/><path d="M14 11h12v3l-3 11a4 4 0 01-6 0L14 14V11z" stroke="#00E5C0" stroke-width="1.8" fill="none"/><defs><linearGradient id="g3" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#00E5C0"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient></defs></svg>
+          </div>
+          <span class="brand-name">Lab<span>Trix</span></span>
+        </div>
+        <p data-i18n="footer.tagline">مجموعه نرم‌افزارهای تخصصی آزمایشگاه تشخیص طبی</p>
+      </div>
+      <div class="footer-links">
+        <a href="#products" data-i18n="nav.products">محصولات</a>
+        <a href="#why" data-i18n="nav.why">چرا لب‌تریکس</a>
+        <a href="#contact" data-i18n="nav.contact">تماس</a>
+      </div>
+      <div class="footer-social">
+        <a href="mailto:labtrix.qc@gmail.com" aria-label="Email" class="social-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+        <a href="tel:+989173307089" aria-label="Phone" class="social-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p data-i18n="footer.copy">© ۱۴۰۴ لب‌تریکس. تمامی حقوق محفوظ است.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
