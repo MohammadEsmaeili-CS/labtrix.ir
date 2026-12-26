@@ -5,14 +5,14 @@ document.addEventListener('DOMContentLoaded', () => {
     setTimeout(() => {
       preloader.classList.add('hidden');
       document.body.style.overflow = '';
-    }, 2200);
+    }, 2000);
   });
   // Fallback in case load already fired
   setTimeout(() => {
     if (!preloader.classList.contains('hidden')) {
       preloader.classList.add('hidden');
     }
-  }, 3200);
+  }, 2800);
 
   // Language
   const savedLang = localStorage.getItem('labtrix-lang') || 'fa';
