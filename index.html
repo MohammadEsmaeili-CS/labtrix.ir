@@ -16,18 +16,20 @@
   <div id="preloader" class="preloader">
     <div class="logo-animation">
       <div class="logo-mark">
-        <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle class="logo-ring" cx="40" cy="40" r="36" stroke="url(#grad)" stroke-width="3"/>
-          <path class="logo-flask" d="M28 22h24v6l-6 22a8 8 0 01-12 0L28 28V22z" stroke="#00E5C0" stroke-width="2.5" fill="none"/>
-          <circle class="logo-bubble b1" cx="36" cy="42" r="2.5" fill="#00E5C0"/>
-          <circle class="logo-bubble b2" cx="44" cy="48" r="1.8" fill="#00E5C0"/>
-          <circle class="logo-bubble b3" cx="40" cy="36" r="1.5" fill="#00E5C0"/>
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
-            <linearGradient id="grad" x1="0" y1="0" x2="80" y2="80">
+            <linearGradient id="grad" x1="18" y1="12" x2="48" y2="54" gradientUnits="userSpaceOnUse">
               <stop stop-color="#00E5C0"/>
               <stop offset="1" stop-color="#0EA5E9"/>
             </linearGradient>
           </defs>
+          <path class="logo-path"
+            d="M18 12 C18 12 18 44 18 48 C18 51.5 20.5 54 24 54 L48 54"
+            stroke="url(#grad)"
+            stroke-width="5.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            fill="none"/>
         </svg>
       </div>
       <div class="logo-text">
@@ -42,7 +44,16 @@
     <div class="container header-inner">
       <a href="#home" class="brand">
         <div class="brand-mark">
-          <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="url(#g2)" stroke-width="2"/><path d="M14 11h12v3l-3 11a4 4 0 01-6 0L14 14V11z" stroke="#00E5C0" stroke-width="1.8" fill="none"/><defs><linearGradient id="g2" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#00E5C0"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient></defs></svg>
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="g2" x1="11" y1="8" x2="30" y2="34" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#00E5C0"/>
+                <stop offset="1" stop-color="#0EA5E9"/>
+              </linearGradient>
+            </defs>
+            <path d="M11 8 C11 8 11 28 11 30.5 C11 32.5 12.5 34 14.5 34 L30 34"
+              stroke="url(#g2)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
         </div>
         <span class="brand-name">Lab<span>Trix</span></span>
       </a>
@@ -117,7 +128,6 @@
         </div>
 
         <div class="products-grid">
-          <!-- Lab Trix QC -->
           <article class="product-card featured">
             <div class="product-icon">
               <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="8" width="32" height="32" rx="8" stroke="currentColor" stroke-width="2"/><path d="M16 24h16M24 16v16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="1.5"/></svg>
@@ -138,7 +148,6 @@
             </div>
           </article>
 
-          <!-- Anbarix -->
           <article class="product-card">
             <div class="product-icon">
               <svg viewBox="0 0 48 48" fill="none"><path d="M8 16l16-8 16 8v16l-16 8-16-8V16z" stroke="currentColor" stroke-width="2"/><path d="M8 16l16 8 16-8M24 24v16" stroke="currentColor" stroke-width="2"/></svg>
@@ -159,7 +168,6 @@
             </div>
           </article>
 
-          <!-- Cost Calculation -->
           <article class="product-card">
             <div class="product-icon">
               <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2"/><path d="M24 14v20M18 20h12M18 28h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -180,7 +188,6 @@
             </div>
           </article>
 
-          <!-- Arzyab -->
           <article class="product-card">
             <div class="product-icon">
               <svg viewBox="0 0 48 48" fill="none"><path d="M12 36V20l12-8 12 8v16" stroke="currentColor" stroke-width="2"/><path d="M18 28h12M18 22h12M18 34h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -201,7 +208,6 @@
             </div>
           </article>
 
-          <!-- Workino -->
           <article class="product-card">
             <div class="product-icon">
               <svg viewBox="0 0 48 48" fill="none"><circle cx="16" cy="18" r="5" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="18" r="5" stroke="currentColor" stroke-width="2"/><path d="M8 36c0-5 4-8 8-8h0c4 0 8 3 8 8M24 36c0-5 4-8 8-8h0c4 0 8 3 8 8" stroke="currentColor" stroke-width="2"/></svg>
@@ -295,7 +301,16 @@
       <div class="footer-brand">
         <div class="brand">
           <div class="brand-mark">
-            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="url(#g3)" stroke-width="2"/><path d="M14 11h12v3l-3 11a4 4 0 01-6 0L14 14V11z" stroke="#00E5C0" stroke-width="1.8" fill="none"/><defs><linearGradient id="g3" x1="0" y1="0" x2="40" y2="40"><stop stop-color="#00E5C0"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient></defs></svg>
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g3" x1="11" y1="8" x2="30" y2="34" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#00E5C0"/>
+                  <stop offset="1" stop-color="#0EA5E9"/>
+                </linearGradient>
+              </defs>
+              <path d="M11 8 C11 8 11 28 11 30.5 C11 32.5 12.5 34 14.5 34 L30 34"
+                stroke="url(#g3)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
           </div>
           <span class="brand-name">Lab<span>Trix</span></span>
         </div>
