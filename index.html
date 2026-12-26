@@ -12,24 +12,29 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <!-- Preloader / Logo Animation -->
   <div id="preloader" class="preloader">
     <div class="logo-animation">
       <div class="logo-mark">
         <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
-            <linearGradient id="grad" x1="18" y1="12" x2="48" y2="54" gradientUnits="userSpaceOnUse">
+            <linearGradient id="grad" x1="16" y1="10" x2="52" y2="54" gradientUnits="userSpaceOnUse">
               <stop stop-color="#00E5C0"/>
               <stop offset="1" stop-color="#0EA5E9"/>
             </linearGradient>
           </defs>
-          <path class="logo-path"
-            d="M18 12 C18 12 18 44 18 48 C18 51.5 20.5 54 24 54 L48 54"
+          <path class="logo-path-main"
+            d="M22 11 C20 11 19 13 19 15 L19 46 C19 51 22 54 27 54 L50 54"
             stroke="url(#grad)"
-            stroke-width="5.5"
+            stroke-width="6.5"
             stroke-linecap="round"
             stroke-linejoin="round"
             fill="none"/>
+          <path class="logo-path-accent"
+            d="M30 54 L50 54"
+            stroke="#00E5C0"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            opacity="0"/>
         </svg>
       </div>
       <div class="logo-text">
@@ -39,20 +44,19 @@
     </div>
   </div>
 
-  <!-- Navigation -->
   <header class="header" id="header">
     <div class="container header-inner">
       <a href="#home" class="brand">
         <div class="brand-mark">
           <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
             <defs>
-              <linearGradient id="g2" x1="11" y1="8" x2="30" y2="34" gradientUnits="userSpaceOnUse">
+              <linearGradient id="g2" x1="10" y1="7" x2="32" y2="34" gradientUnits="userSpaceOnUse">
                 <stop stop-color="#00E5C0"/>
                 <stop offset="1" stop-color="#0EA5E9"/>
               </linearGradient>
             </defs>
-            <path d="M11 8 C11 8 11 28 11 30.5 C11 32.5 12.5 34 14.5 34 L30 34"
-              stroke="url(#g2)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <path d="M14 7 C12.5 7 12 8.5 12 10 L12 29 C12 32 14 34 17 34 L31 34"
+              stroke="url(#g2)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
           </svg>
         </div>
         <span class="brand-name">Lab<span>Trix</span></span>
@@ -79,7 +83,6 @@
   </header>
 
   <main>
-    <!-- Hero -->
     <section class="hero" id="home">
       <div class="hero-bg">
         <div class="hero-grid"></div>
@@ -118,7 +121,6 @@
       </div>
     </section>
 
-    <!-- Products -->
     <section class="products" id="products">
       <div class="container">
         <div class="section-header">
@@ -231,7 +233,6 @@
       </div>
     </section>
 
-    <!-- Why Lab Trix -->
     <section class="why" id="why">
       <div class="container">
         <div class="section-header">
@@ -264,7 +265,6 @@
       </div>
     </section>
 
-    <!-- CTA / Contact -->
     <section class="contact" id="contact">
       <div class="container">
         <div class="contact-card">
@@ -295,7 +295,6 @@
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
@@ -303,13 +302,13 @@
           <div class="brand-mark">
             <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
               <defs>
-                <linearGradient id="g3" x1="11" y1="8" x2="30" y2="34" gradientUnits="userSpaceOnUse">
+                <linearGradient id="g3" x1="10" y1="7" x2="32" y2="34" gradientUnits="userSpaceOnUse">
                   <stop stop-color="#00E5C0"/>
                   <stop offset="1" stop-color="#0EA5E9"/>
                 </linearGradient>
               </defs>
-              <path d="M11 8 C11 8 11 28 11 30.5 C11 32.5 12.5 34 14.5 34 L30 34"
-                stroke="url(#g3)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <path d="M14 7 C12.5 7 12 8.5 12 10 L12 29 C12 32 14 34 17 34 L31 34"
+                stroke="url(#g3)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
             </svg>
           </div>
           <span class="brand-name">Lab<span>Trix</span></span>
