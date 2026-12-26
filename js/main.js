@@ -1,4 +1,13 @@
 document.addEventListener('DOMContentLoaded', () => {
+  const statusEl = document.getElementById('a11y-status');
+  const announce = (msg) => {
+    if (!statusEl) return;
+    statusEl.textContent = '';
+    requestAnimationFrame(() => {
+      statusEl.textContent = msg;
+    });
+  };
+
   // Preloader
   const preloader = document.getElementById('preloader');
   document.body.style.overflow = 'hidden';
@@ -6,21 +15,39 @@ document.addEventListener('DOMContentLoaded', () => {
   const hidePreloader = () => {
     if (!preloader || preloader.classList.contains('hidden')) return;
     preloader.classList.add('hidden');
+    preloader.setAttribute('aria-busy', 'false');
+    preloader.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
+    announce('محتوای صفحه بارگذاری شد');
   };
 
   window.addEventListener('load', () => setTimeout(hidePreloader, 1850));
   setTimeout(hidePreloader, 2600);
 
   // Language
+  const langNames = { fa: 'فارسی', en: 'English', ar: 'العربية' };
   const savedLang = localStorage.getItem('labtrix-lang') || 'fa';
   if (window.LabTrixI18n) {
     window.LabTrixI18n.setLanguage(savedLang);
   }
 
+  const syncLangButtons = (lang) => {
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      const active = btn.dataset.lang === lang;
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+  };
+  syncLangButtons(savedLang);
+
   document.querySelectorAll('.lang-btn').forEach(btn => {
     btn.addEventListener('click', () => {
-      window.LabTrixI18n.setLanguage(btn.dataset.lang);
+      const lang = btn.dataset.lang;
+      if (window.LabTrixI18n) {
+        window.LabTrixI18n.setLanguage(lang);
+      }
+      syncLangButtons(lang);
+      announce(langNames[lang] ? `زبان به ${langNames[lang]} تغییر کرد` : 'Language changed');
     });
   });
 
@@ -35,19 +62,34 @@ document.addEventListener('DOMContentLoaded', () => {
   // Mobile nav
   const toggle = document.getElementById('mobileToggle');
   const nav = document.getElementById('nav');
+
+  const closeNav = () => {
+    if (!nav || !toggle) return;
+    nav.classList.remove('open');
+    toggle.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  };
+
   if (toggle && nav) {
     toggle.addEventListener('click', () => {
       const open = nav.classList.toggle('open');
       toggle.classList.toggle('open', open);
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) {
+        const first = nav.querySelector('.nav-link');
+        if (first) first.focus();
+      }
     });
 
     nav.querySelectorAll('.nav-link').forEach(link => {
-      link.addEventListener('click', () => {
-        nav.classList.remove('open');
-        toggle.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
-      });
+      link.addEventListener('click', closeNav);
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && nav.classList.contains('open')) {
+        closeNav();
+        toggle.focus();
+      }
     });
   }
 
@@ -61,7 +103,10 @@ document.addEventListener('DOMContentLoaded', () => {
         if (entry.isIntersecting) {
           const id = entry.target.getAttribute('id');
           navLinks.forEach(link => {
-            link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+            const isActive = link.getAttribute('href') === `#${id}`;
+            link.classList.toggle('active', isActive);
+            if (isActive) link.setAttribute('aria-current', 'page');
+            else link.removeAttribute('aria-current');
           });
         }
       });
@@ -88,4 +133,12 @@ document.addEventListener('DOMContentLoaded', () => {
   } else {
     revealEls.forEach(el => el.classList.add('revealed'));
   }
+
+  // Skip link focus main
+  document.querySelectorAll('.skip-link').forEach(link => {
+    link.addEventListener('click', () => {
+      const main = document.getElementById('main-content');
+      if (main) setTimeout(() => main.focus(), 0);
+    });
+  });
 });
