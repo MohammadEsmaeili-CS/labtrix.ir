@@ -1,18 +1,16 @@
 document.addEventListener('DOMContentLoaded', () => {
   // Preloader
   const preloader = document.getElementById('preloader');
-  window.addEventListener('load', () => {
-    setTimeout(() => {
-      preloader.classList.add('hidden');
-      document.body.style.overflow = '';
-    }, 2000);
-  });
-  // Fallback in case load already fired
-  setTimeout(() => {
-    if (!preloader.classList.contains('hidden')) {
-      preloader.classList.add('hidden');
-    }
-  }, 2800);
+  document.body.style.overflow = 'hidden';
+
+  const hidePreloader = () => {
+    if (!preloader || preloader.classList.contains('hidden')) return;
+    preloader.classList.add('hidden');
+    document.body.style.overflow = '';
+  };
+
+  window.addEventListener('load', () => setTimeout(hidePreloader, 1850));
+  setTimeout(hidePreloader, 2600);
 
   // Language
   const savedLang = localStorage.getItem('labtrix-lang') || 'fa';
@@ -29,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Header scroll
   const header = document.getElementById('header');
   const onScroll = () => {
-    header.classList.toggle('scrolled', window.scrollY > 40);
+    header.classList.toggle('scrolled', window.scrollY > 24);
   };
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
@@ -37,23 +35,27 @@ document.addEventListener('DOMContentLoaded', () => {
   // Mobile nav
   const toggle = document.getElementById('mobileToggle');
   const nav = document.getElementById('nav');
-  toggle.addEventListener('click', () => {
-    nav.classList.toggle('open');
-    toggle.classList.toggle('open');
-  });
-
-  nav.querySelectorAll('.nav-link').forEach(link => {
-    link.addEventListener('click', () => {
-      nav.classList.remove('open');
-      toggle.classList.remove('open');
+  if (toggle && nav) {
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
-  });
+
+    nav.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
 
   // Active nav on scroll
   const sections = document.querySelectorAll('section[id]');
   const navLinks = document.querySelectorAll('.nav-link');
 
-  const observer = new IntersectionObserver(
+  const navObserver = new IntersectionObserver(
     entries => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -64,8 +66,26 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
     },
-    { rootMargin: '-40% 0px -50% 0px' }
+    { rootMargin: '-42% 0px -48% 0px' }
   );
+  sections.forEach(sec => navObserver.observe(sec));
 
-  sections.forEach(sec => observer.observe(sec));
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && revealEls.length) {
+    const revealObs = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            revealObs.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+    );
+    revealEls.forEach(el => revealObs.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('revealed'));
+  }
 });
