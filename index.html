@@ -5,11 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lab Trix | لب‌تریکس</title>
   <meta name="description" content="مجموعه نرم‌افزارهای تخصصی آزمایشگاهی لب‌تریکس — کنترل کیفی، انبارداری، ارزیابی، محاسبه هزینه و فضای کاری تیمی" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <meta name="theme-color" content="#0B1C2D" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/polish.css" />
 </head>
 <body>
   <div id="preloader" class="preloader">
@@ -72,7 +74,7 @@
           <button class="lang-btn" data-lang="en">EN</button>
           <button class="lang-btn" data-lang="ar">AR</button>
         </div>
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -85,7 +87,7 @@
         <div class="hero-grid"></div>
         <div class="hero-glow"></div>
       </div>
-      <div class="container hero-content">
+      <div class="container hero-content reveal">
         <div class="hero-badge" data-i18n="hero.badge">مجموعه نرم‌افزارهای تخصصی آزمایشگاه</div>
         <h1 class="hero-title">
           <span data-i18n="hero.title1">لب‌تریکس</span>
@@ -120,14 +122,14 @@
 
     <section class="products" id="products">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header reveal">
           <span class="section-tag" data-i18n="products.tag">محصولات</span>
           <h2 class="section-title" data-i18n="products.title">مجموعه کامل ابزارهای آزمایشگاهی</h2>
           <p class="section-desc" data-i18n="products.desc">هر نرم‌افزار را می‌توانید جداگانه یا به صورت مجموعه تهیه کنید.</p>
         </div>
 
         <div class="products-grid">
-          <article class="product-card featured">
+          <article class="product-card featured reveal reveal-delay-1">
             <div class="product-icon">
               <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="8" width="32" height="32" rx="8" stroke="currentColor" stroke-width="2"/><path d="M16 24h16M24 16v16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="1.5"/></svg>
             </div>
@@ -147,7 +149,7 @@
             </div>
           </article>
 
-          <article class="product-card">
+          <article class="product-card reveal reveal-delay-1">
             <div class="product-icon">
               <svg viewBox="0 0 48 48" fill="none"><path d="M8 16l16-8 16 8v16l-16 8-16-8V16z" stroke="currentColor" stroke-width="2"/><path d="M8 16l16 8 16-8M24 24v16" stroke="currentColor" stroke-width="2"/></svg>
             </div>
@@ -167,7 +169,7 @@
             </div>
           </article>
 
-          <article class="product-card">
+          <article class="product-card reveal reveal-delay-2">
             <div class="product-icon">
               <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2"/><path d="M24 14v20M18 20h12M18 28h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
             </div>
@@ -187,7 +189,7 @@
             </div>
           </article>
 
-          <article class="product-card">
+          <article class="product-card reveal reveal-delay-3">
             <div class="product-icon">
               <svg viewBox="0 0 48 48" fill="none"><path d="M12 36V20l12-8 12 8v16" stroke="currentColor" stroke-width="2"/><path d="M18 28h12M18 22h12M18 34h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
             </div>
@@ -207,7 +209,7 @@
             </div>
           </article>
 
-          <article class="product-card">
+          <article class="product-card reveal reveal-delay-4">
             <div class="product-icon">
               <svg viewBox="0 0 48 48" fill="none"><circle cx="16" cy="18" r="5" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="18" r="5" stroke="currentColor" stroke-width="2"/><path d="M8 36c0-5 4-8 8-8h0c4 0 8 3 8 8M24 36c0-5 4-8 8-8h0c4 0 8 3 8 8" stroke="currentColor" stroke-width="2"/></svg>
             </div>
@@ -232,28 +234,28 @@
 
     <section class="why" id="why">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header reveal">
           <span class="section-tag" data-i18n="why.tag">مزایا</span>
           <h2 class="section-title" data-i18n="why.title">چرا لب‌تریکس؟</h2>
           <p class="section-desc" data-i18n="why.desc">از تجربه واقعی آزمایشگاه ساخته شده تا کار روزمره شما را ساده‌تر کند.</p>
         </div>
         <div class="why-grid">
-          <div class="why-card">
+          <div class="why-card reveal reveal-delay-1">
             <div class="why-num">۰۱</div>
             <h3 data-i18n="why.1.title">طراحی شده توسط متخصصان آزمایشگاه</h3>
             <p data-i18n="why.1.desc">از نیاز واقعی کار با برگه‌ها و فایل‌های پراکنده متولد شد تا محیطی ساده و کاربردی ارائه دهد.</p>
           </div>
-          <div class="why-card">
+          <div class="why-card reveal reveal-delay-2">
             <div class="why-num">۰۲</div>
             <h3 data-i18n="why.2.title">نسخه نصبی و آنلاین</h3>
             <p data-i18n="why.2.desc">انتخاب بین ذخیره محلی روی ویندوز یا دسترسی از هر دستگاه با مرورگر — متناسب با شیوه کار شما.</p>
           </div>
-          <div class="why-card">
+          <div class="why-card reveal reveal-delay-3">
             <div class="why-num">۰۳</div>
             <h3 data-i18n="why.3.title">مجموعه یکپارچه</h3>
             <p data-i18n="why.3.desc">کنترل کیفی، انبار، هزینه و ارزیابی در کنار هم — قابل تهیه جداگانه یا به صورت بسته کامل.</p>
           </div>
-          <div class="why-card">
+          <div class="why-card reveal reveal-delay-4">
             <div class="why-num">۰۴</div>
             <h3 data-i18n="why.4.title">دوره آزمایشی رایگان</h3>
             <p data-i18n="why.4.desc">قبل از خرید، نسخه نصبی را یک ماه و نسخه آنلاین را ۱۵ روز رایگان امتحان کنید.</p>
@@ -264,7 +266,7 @@
 
     <section class="contact" id="contact">
       <div class="container">
-        <div class="contact-card">
+        <div class="contact-card reveal">
           <div class="contact-content">
             <h2 data-i18n="contact.title">آماده شروع هستید؟</h2>
             <p data-i18n="contact.desc">برای دریافت دمو، نسخه آزمایشی یا مشاوره رایگان با ما در ارتباط باشید.</p>
