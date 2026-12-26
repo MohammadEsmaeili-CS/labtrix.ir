@@ -12,7 +12,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/polish.css" />
-  <link rel="stylesheet" href="css/editorial.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">پرش به محتوای اصلی</a>
@@ -86,91 +85,40 @@
   </header>
 
   <main id="main-content" tabindex="-1">
-    <section class="hero hero-editorial" id="home" aria-label="معرفی">
+    <section class="hero" id="home" aria-label="معرفی">
       <div class="hero-bg">
         <div class="hero-grid"></div>
         <div class="hero-glow"></div>
-        <div class="hero-glow hero-glow-2"></div>
       </div>
-      <div class="container hero-split reveal">
-        <div class="hero-copy">
-          <div class="hero-badge" data-i18n="hero.badge">مجموعه نرم‌افزارهای تخصصی آزمایشگاه</div>
-          <h1 class="hero-title">
-            <span data-i18n="hero.title1">لب‌تریکس</span>
-            <span class="gradient-text" data-i18n="hero.title2">هوشمندسازی آزمایشگاه</span>
-          </h1>
-          <p class="hero-desc" data-i18n="hero.desc">
-            از کنترل کیفی و مدیریت انبار تا ارزیابی عملکرد و محاسبه هزینه هر تست — همه ابزارهای ضروری آزمایشگاه در یک مجموعه یکپارچه.
-          </p>
-          <div class="hero-cta">
-            <a href="#products" class="btn btn-primary">
-              <span data-i18n="hero.cta1">مشاهده محصولات</span>
-              <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
-            <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta2">درخواست دمو</a>
-          </div>
-          <div class="hero-stats">
-            <div class="stat">
-              <div class="stat-num">۵+</div>
-              <div class="stat-label" data-i18n="hero.stat1">محصول تخصصی</div>
-            </div>
-            <div class="stat">
-              <div class="stat-num">۲</div>
-              <div class="stat-label" data-i18n="hero.stat2">نسخه نصبی و آنلاین</div>
-            </div>
-            <div class="stat">
-              <div class="stat-num">۲۴/۷</div>
-              <div class="stat-label" data-i18n="hero.stat3">پشتیبانی</div>
-            </div>
-          </div>
+      <div class="container hero-content reveal">
+        <div class="hero-badge" data-i18n="hero.badge">مجموعه نرم‌افزارهای تخصصی آزمایشگاه</div>
+        <h1 class="hero-title">
+          <span data-i18n="hero.title1">لب‌تریکس</span>
+          <span class="gradient-text" data-i18n="hero.title2">هوشمندسازی آزمایشگاه</span>
+        </h1>
+        <p class="hero-desc" data-i18n="hero.desc">
+          از کنترل کیفی و مدیریت انبار تا ارزیابی عملکرد و محاسبه هزینه هر تست — همه ابزارهای ضروری آزمایشگاه در یک مجموعه یکپارچه.
+        </p>
+        <div class="hero-cta">
+          <a href="#products" class="btn btn-primary">
+            <span data-i18n="hero.cta1">مشاهده محصولات</span>
+            <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta2">درخواست دمو</a>
         </div>
-
-        <div class="hero-visual" aria-hidden="true">
-          <div class="dash-window">
-            <div class="dash-titlebar">
-              <div class="dash-dots"><span></span><span></span><span></span></div>
-              <div class="dash-title">Lab Trix QC — کنترل کیفی</div>
-            </div>
-            <div class="dash-body">
-              <div class="dash-sidebar">
-                <div class="dash-nav-item active"></div>
-                <div class="dash-nav-item"></div>
-                <div class="dash-nav-item"></div>
-                <div class="dash-nav-item"></div>
-              </div>
-              <div class="dash-main">
-                <div class="dash-kpis">
-                  <div class="dash-kpi"><div class="dash-kpi-val">98.4%</div><div class="dash-kpi-label">دقت</div></div>
-                  <div class="dash-kpi"><div class="dash-kpi-val">12</div><div class="dash-kpi-label">آزمایش</div></div>
-                  <div class="dash-kpi"><div class="dash-kpi-val">OK</div><div class="dash-kpi-label">وضعیت</div></div>
-                </div>
-                <div class="dash-chart">
-                  <svg viewBox="0 0 320 120" preserveAspectRatio="none" class="chart-svg">
-                    <defs>
-                      <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stop-color="#00E5C0" stop-opacity="0.35"/>
-                        <stop offset="100%" stop-color="#00E5C0" stop-opacity="0"/>
-                      </linearGradient>
-                    </defs>
-                    <line x1="0" y1="30" x2="320" y2="30" stroke="rgba(255,255,255,0.08)" stroke-dasharray="4 4"/>
-                    <line x1="0" y1="60" x2="320" y2="60" stroke="rgba(0,229,192,0.25)"/>
-                    <line x1="0" y1="90" x2="320" y2="90" stroke="rgba(255,255,255,0.08)" stroke-dasharray="4 4"/>
-                    <path d="M0 72 L40 65 L80 78 L120 48 L160 55 L200 42 L240 58 L280 38 L320 45 L320 120 L0 120 Z" fill="url(#chartFill)"/>
-                    <path d="M0 72 L40 65 L80 78 L120 48 L160 55 L200 42 L240 58 L280 38 L320 45" fill="none" stroke="#00E5C0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                    <circle cx="200" cy="42" r="4" fill="#00E5C0"/>
-                    <circle cx="280" cy="38" r="4" fill="#2E8BFF"/>
-                  </svg>
-                </div>
-                <div class="dash-rows">
-                  <div class="dash-row"><span></span><span></span><span class="ok"></span></div>
-                  <div class="dash-row"><span></span><span></span><span class="ok"></span></div>
-                  <div class="dash-row"><span></span><span></span><span class="warn"></span></div>
-                </div>
-              </div>
-            </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-num">۵+</div>
+            <div class="stat-label" data-i18n="hero.stat1">محصول تخصصی</div>
           </div>
-          <div class="dash-float dash-float-1">QC</div>
-          <div class="dash-float dash-float-2">Anbarix</div>
+          <div class="stat">
+            <div class="stat-num">۲</div>
+            <div class="stat-label" data-i18n="hero.stat2">نسخه نصبی و آنلاین</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">۲۴/۷</div>
+            <div class="stat-label" data-i18n="hero.stat3">پشتیبانی</div>
+          </div>
         </div>
       </div>
     </section>
